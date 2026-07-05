@@ -1,0 +1,11 @@
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\bin\Debug\net10.0\HttpClientPlayground.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\bin\Debug\net10.0\HttpClientPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\bin\Debug\net10.0\HttpClientPlayground.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\refint\HttpClientPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\HttpClientPlayground.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 188 Call Real APIs in C# Master HttpClient\src\HttpClientPlayground\obj\Debug\net10.0\ref\HttpClientPlayground.dll

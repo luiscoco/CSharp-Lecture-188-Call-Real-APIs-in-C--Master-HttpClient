@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HttpClientPlayground/HttpClientPlayground.csproj" />
+    <Project Path="src/HttpClientPlayground.Runner/HttpClientPlayground.Runner.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HttpClientPlayground.Tests/HttpClientPlayground.Tests.csproj" />
+  </Folder>
+</Solution>
